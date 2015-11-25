@@ -1,0 +1,9 @@
+When creating your mod with the CustomNPCs API you will want to:
+`
+@Mod(modid = YourMod.MODID, version = YourMod.VERSION, dependencies = "after:customnpcs")
+`
+or if its required:
+`
+@Mod(modid = YourMod.MODID, version = YourMod.VERSION, dependencies = "required-after:customnpcs")
+`
+To make sure CustomNPCs is loaded first.
