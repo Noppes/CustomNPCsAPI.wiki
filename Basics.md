@@ -12,6 +12,6 @@ Simple event handler:
     public class CustomNPCEventHandler {
         @SubscribeEvent
         public void onInteract(NpcEvent.InteractEvent event){
-        
+            //your code
         }
     }
